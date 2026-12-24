@@ -1,0 +1,63 @@
+body { 	
+	font-family: Verdana, Tahoma, Arial; 
+	font-size: 10px; 
+	color: #000000; 
+	background-color: #ffffff; 
+	margin: 5px;
+	padding: 0px;
+}
+a:link { 
+	text-decoration: none;
+}
+a:visited {
+	text-decoration: none;
+}
+a:hover {
+	text-decoration: underline;
+}
+td {
+	color: #000000; 
+	font-size: 10px;
+}
+.header {
+	font-weight: bold; 
+	font-family: verdana; 
+	font-size: 10px;
+}
+.header_news {
+	font-weight: bold; 
+	text-transform: uppercase;
+}
+.table_top {
+	font-weight: bold; 
+	color: #ffffff;
+}
+td.scores {
+	font-size: 12px;
+	font-weight: bold;
+}
+td.brackets {
+	background-color: #002372;
+	font-family: Arial;
+	font-size: 11px;
+	color: #ffffff;
+	font-weight: bold;
+	padding-right: 4px;
+	padding-left: 4px;
+	height: 20px;
+}
+.brackets:hover {
+	text-decoration: underline;
+}
+body { margin: 0 }
+header { background: #002372; color: #fff; font: bold 24px Verdana, Arial, sans-serif; padding: 24px 16px }
+header a:link, header a:visited, nav a:link, nav a:visited { color: #fff }
+.layout { display: grid; grid-template-columns: 177px minmax(0, 1fr); grid-template-rows: auto 1fr; margin: 0 auto; max-width: 960px; min-height: 100vh }
+.layout > header { grid-column: 1 / -1 }
+nav { background: #002372; border-top: 1px solid #fff; color: #fff; font-size: 10px; padding-bottom: 16px }
+nav > a { border-bottom: 1px solid #fff; display: block; font-size: 12px; font-weight: bold; padding: 6px 8px }
+nav p { line-height: 1.6; margin: 0; padding: 8px }
+main { padding: 16px }
+main a:link, main a:visited { color: blue }
+main .brackets a:link, main .brackets a:visited { color: #fff }
+main img { vertical-align: middle }
